@@ -2,6 +2,11 @@
 
 An immersive cinematic birthday & New Year 2027 surprise website for **Sahana**, PhD research scholar in Zoology — built with React, Tailwind CSS, Framer Motion, and Three.js.
 
+**Live worldwide:** https://shivaprasadtotagi.github.io/sahana-universe/  
+**Source:** https://github.com/shivaprasadtotagi/sahana-universe
+
+Every push to `main` automatically builds and deploys the site to GitHub Pages via `.github/workflows/deploy.yml`.
+
 ## Run it
 
 ```bash
