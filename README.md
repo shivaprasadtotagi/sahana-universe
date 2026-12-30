@@ -2,10 +2,11 @@
 
 An immersive cinematic birthday & New Year 2027 surprise website for **Sahana**, PhD research scholar in Zoology — built with React, Tailwind CSS, Framer Motion, and Three.js.
 
-**Live worldwide:** https://shivaprasadtotagi.github.io/sahana-universe/  
+**Live on Cloudflare Pages:** https://sahana-universe.pages.dev/  
+**Also on GitHub Pages:** https://shivaprasadtotagi.github.io/sahana-universe/  
 **Source:** https://github.com/shivaprasadtotagi/sahana-universe
 
-Every push to `main` automatically builds and deploys the site to GitHub Pages via `.github/workflows/deploy.yml`.
+The Cloudflare Pages project `sahana-universe` is connected to this GitHub repository (`main`, `npm run build` → `dist`), so every push automatically builds and deploys to Cloudflare's global edge network. GitHub Pages also deploys via `.github/workflows/deploy.yml`.
 
 ## Run it
 
